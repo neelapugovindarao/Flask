@@ -23,3 +23,56 @@
         h1 {
             margin-bottom: 20px;
         }
+
+
+        
+        input {
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid gray;
+        }
+
+        
+        button {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        button:hover{
+            background-color :rgb(7, 47, 132);
+        }
+        .pass {
+            color: rgb(0, 128, 2);
+        }
+
+
+        </style>
+    </head>
+
+    <body>
+
+        <div class = "con" >
+            <h1>🎓Result</h1>
+
+            <form method = "post">
+                <input type = "number" placeholder = "Enter Number" name = "marks">
+                <br>
+                <button type = "submit">Enter</button>
+            </form>
+
+            {% if result == True %}
+            <h2 class = "pass">pass✅</h2>
+            <h3 class = "grade">GRADE {{grade}}</h2>        
+            {% elif result == False %}
+            <h2 class="fail">Fail ❌</h2>
+            <h3 class="grade">Grade: {{ grade }}</h3>
+            {% endif %}
+        </div>
+    </body>
+</html> 
